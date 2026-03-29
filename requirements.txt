@@ -1,0 +1,16 @@
+# Web Framework
+streamlit==1.32.2
+
+# Data Manipulation & Mathematical Operations
+pandas==2.2.1
+numpy==1.26.4
+
+# Machine Learning
+scikit-learn==1.4.1.post1
+
+# Utility for saving/loading the trained model
+joblib==1.3.2
+
+# Parsing HTML/Emails for link extraction
+beautifulsoup4==4.12.3
+lxml==5.1.0
